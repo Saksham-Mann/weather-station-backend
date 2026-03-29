@@ -1,6 +1,6 @@
 # 🔥 Weather Station Backend
 
-This project uses **Firebase** as a serverless backend for authentication, real-time data streaming, and historical storage.
+This project uses **Firebase** as a serverless backend for authentication, real-time data streaming, and historical storage. It powers the live React dashboard at [weather-station-psi-woad.vercel.app](https://weather-station-psi-woad.vercel.app).
 
 ## 🗄️ Database Structure
 
